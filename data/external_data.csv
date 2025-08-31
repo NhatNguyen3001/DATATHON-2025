@@ -1,0 +1,10 @@
+Site,Vertical Drop,Skiable Area,Skiability Index,Lifts,Terrain_difficult,Accessible_with_PublicTransport,Accessible_with_Car,Night Skiing (Yes/No),Accommodation_Beds,Lift_Capacity_per_hour,Adult_Day_Pass_AUD,Season_Pass_Adult_AUD,Has_Terrain_Parks,Has_Snowmaking,Has_Spa_Facilities,Annual_Events
+Mt Baw Baw,0,30,0.028,0.149,0,0,1,0,200,3000,Low,Low,1,1,0,0.19
+Mt. Stirling,1,45,0.037,0,0,0,1,0,50,800,Low,Low,0,0,0,0
+Mt Hotham,1,320,0.257,0.277,1,1,1,1,800,12000,Moderate,Moderate,1,1,1,0.381
+Falls Creek,0,450,0.362,0.319,1,0,1,1,1500,18000,Moderate,Moderate,1,1,1,0.524
+Mt Buller,1,300,0.248,0.468,1,1,1,1,1200,22000,Moderate,Moderate,1,1,1,0.762
+Selwyn Snow Resort,0,45,0.038,0.234,0,0,1,0,100,4000,Moderate,Low,1,1,0,0.095
+Thredbo,1,480,0.386,0.298,1,1,1,1,4820,25000,High,High,1,1,1,0.667
+Perisher,1,1245,1,1,0,1,1,1,4500,53990,High,Moderate,1,1,1,1
+Charlotte Pass,0,50,0.041,0.128,0,0,1,0,611,2500,Moderate,Moderate,0,0,0,0.19
